@@ -1,0 +1,8 @@
+pandas
+requests
+streamlit
+plotly
+fpdf
+kaleido
+xlsxwriter
+openpyxl

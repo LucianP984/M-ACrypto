@@ -1,0 +1,21 @@
+Date,Acquirer,Target_Name,Deal_Price_USD,DefiLlama_Slug,Sector
+2022-01-15,Sequoia,Uniswap Labs,165000000,uniswap,DEX
+2022-03-24,Paradigm,Ethereum Name Service,133000000,ens,Infrastructure
+2021-11-16,Binance,dYdX,65000000,dydx,Derivatives
+2022-02-22,Tiger Global,Aave,100000000,aave,Lending
+2021-09-01,Polychain,Compound,250000000,compound,Lending
+2022-05-12,Andreessen,Curve Finance,90000000,curve,DEX
+2021-07-20,Paradigm,MakerDAO,150000000,makerdao,Lending
+2022-08-03,FTX Ventures,Lido,70000000,lido,Liquid Staking
+2021-12-10,Three Arrows,SushiSwap,60000000,sushiswap,DEX
+2022-04-15,Jump Capital,Balancer,45000000,balancer,DEX
+2022-06-20,Framework,GMX,50000000,gmx,Derivatives
+2021-10-05,Pantera,PancakeSwap,80000000,pancakeswap,DEX
+2022-07-11,Coinbase Ventures,Optimism,75000000,optimism,Layer 2
+2021-08-25,Alameda,Serum,55000000,serum,DEX
+2022-09-14,Dragonfly,Arbitrum,95000000,arbitrum,Layer 2
+2021-05-18,Framework,Yearn Finance,120000000,yearn-finance,Yield
+2022-10-22,Polychain,Stargate,85000000,stargate,Bridge
+2021-06-30,Paradigm,Convex Finance,110000000,convex-finance,Yield
+2022-11-08,Sequoia,Rocket Pool,65000000,rocket-pool,Liquid Staking
+2021-04-12,Tiger Global,Frax Finance,40000000,frax,Stablecoin
